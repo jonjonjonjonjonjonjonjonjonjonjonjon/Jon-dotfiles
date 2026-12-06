@@ -5,17 +5,17 @@
 ------------------
 
 hl.monitor({
-	output = "DP-3",
-	mode = "3440x1440@180",
-	position = "0x1080",
-	scale = 1,
+    output = "DP-3",
+    mode = "3440x1440@180",
+    position = "0x1080",
+    scale = 1,
 })
 
 hl.monitor({
-	output = "HDMI-A-1",
-	mode = "1920x1080@60.00Hz",
-	position = "0x0",
-	scale = 1,
+    output = "HDMI-A-1",
+    mode = "1920x1080@60.00Hz",
+    position = "0x0",
+    scale = 1,
 })
 ---------------------
 ---- MY PROGRAMS ----
@@ -32,34 +32,34 @@ local hy3 = hl.plugin.hy3
 -------------------
 
 hl.workspace_rule({
-	workspace = 1,
-	monitor = "DP-3",
+    workspace = 1,
+    monitor = "DP-3",
 })
 
 hl.on("hyprland.start", function()
-	hl.exec_cmd("kitty -1 --start-as hidden")
-	hl.exec_cmd("/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
+    hl.exec_cmd("kitty -1 --start-as hidden")
+    hl.exec_cmd("/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
 
-	hl.exec_cmd("hyprctl setcursor Hackneyed-24px 24")
+    hl.exec_cmd("hyprctl setcursor Hackneyed-24px 24")
 
-	hl.exec_cmd("wl-paste --watch cliphist store")
+    hl.exec_cmd("wl-paste --watch cliphist store")
 
-	hl.exec_cmd("qs -c overview")
-	hl.exec_cmd("qs")
+    hl.exec_cmd("qs -c overview")
+    hl.exec_cmd("qs")
 
-	hl.exec_cmd("swaybg -o 'DP-3' -i ~/Pictures/Wallpapers/skull.png")
-	hl.exec_cmd("swaybg -o 'HDMI-A-1' -i ~/Pictures/Wallpapers/Traveller.jpg")
+    hl.exec_cmd("swaybg -o 'DP-3' -i ~/Pictures/Wallpapers/skull.png")
+    hl.exec_cmd("swaybg -o 'HDMI-A-1' -i ~/Pictures/Wallpapers/Traveller.jpg")
 
-	hl.exec_cmd("$HOME/.config/eww/scripts/start.sh")
+    hl.exec_cmd("$HOME/.config/eww/scripts/start.sh")
 
-	hl.exec_cmd("blueman-applet & disown")
-	hl.exec_cmd("nm-applet & disown")
+    hl.exec_cmd("blueman-applet & disown")
+    hl.exec_cmd("nm-applet & disown")
 
-	hl.exec_cmd("hyprpm reload -n")
+    hl.exec_cmd("hyprpm reload -n")
 
-	hl.exec_cmd([[hyprctl dispatch "hl.dsp.focus({ workspace = 1 })"]])
-	hl.exec_cmd([[hyprctl dispatch "hl.dsp.workspace.toggle_special('magic')"]])
-	hl.exec_cmd([[hyprctl dispatch "hl.dsp.exec_cmd('kitty -1 -e sudo timeshift --check')"]]) --nedded to spawn in special workspace its stupid but it works
+    hl.exec_cmd([[hyprctl dispatch "hl.dsp.focus({ workspace = 1 })"]])
+    hl.exec_cmd([[hyprctl dispatch "hl.dsp.workspace.toggle_special('magic')"]])
+    hl.exec_cmd([[hyprctl dispatch "hl.dsp.exec_cmd('kitty -1 -e sudo timeshift --check')"]]) --nedded to spawn in special workspace its stupid but it works
 end)
 
 -------------------------------
@@ -76,98 +76,98 @@ hl.env("LANG", "pt_PT.UTF-8")
 
 hl.config({
 
-	plugin = {
+    plugin = {
 
-		hy3 = {
-			no_gaps_when_only = false,
-			node_collapse_policy = 2,
-			group_inset = 10,
-			tab_first_window = false,
-			tabs = {
-				radius = 0,
-				height = 15,
-				padding = 0,
-			},
-		},
-	},
-	general = {
+        hy3 = {
+            no_gaps_when_only = false,
+            node_collapse_policy = 2,
+            group_inset = 10,
+            tab_first_window = false,
+            tabs = {
+                radius = 0,
+                height = 15,
+                padding = 0,
+            },
+        },
+    },
+    general = {
 
-		gaps_in = 5,
-		gaps_out = 10,
+        gaps_in = 5,
+        gaps_out = 10,
 
-		border_size = 3,
+        border_size = 3,
 
-		col = {
-			active_border = { colors = {"#89c559", "#7159c5"}, angle = 45 },
-			inactive_border = "rgb(000000)",
-		},
+        col = {
+            active_border = { colors = { "#89c559", "#7159c5" }, angle = 45 },
+            inactive_border = "rgb(000000)",
+        },
 
-		resize_on_border = true,
+        resize_on_border = true,
 
-		allow_tearing = false,
+        allow_tearing = false,
 
-		layout = "hy3",
-	},
+        layout = "hy3",
+    },
 
-	decoration = {
+    decoration = {
 
-		rounding = 0,
+        rounding = 0,
 
-		active_opacity = 1.0,
-		inactive_opacity = 0.8,
+        active_opacity = 1.0,
+        inactive_opacity = 0.8,
 
-		shadow = {
-			enabled = true,
-			range = 16,
-			render_power = 4,
-			color = "rgba(00000000)",
-		},
+        shadow = {
+            enabled = true,
+            range = 16,
+            render_power = 4,
+            color = "rgba(00000000)",
+        },
 
-		blur = {
-			enabled = true,
-			new_optimizations = true,
-			size = 2,
-			passes = 3,
-			vibrancy = 0.1696,
-		},
-	},
+        blur = {
+            enabled = true,
+            new_optimizations = true,
+            size = 2,
+            passes = 3,
+            vibrancy = 0.1696,
+        },
+    },
 
-	animations = {
-		enabled = true,
-	},
+    animations = {
+        enabled = true,
+    },
 
-	dwindle = {
-		preserve_split = true,
-	},
+    dwindle = {
+        preserve_split = true,
+    },
 
-	master = {
-		new_status = "master",
-	},
+    master = {
+        new_status = "master",
+    },
 
-	misc = {
-		force_default_wallpaper = 0,
-		disable_hyprland_logo = true,
-	},
+    misc = {
+        force_default_wallpaper = 0,
+        disable_hyprland_logo = true,
+    },
 
-	cursor = {
-		no_hardware_cursors = true,
-	},
+    cursor = {
+        no_hardware_cursors = true,
+    },
 
-	input = {
+    input = {
 
-		kb_layout = "us",
-		kb_variant = "intl",
+        kb_layout = "us",
+        kb_variant = "intl",
 
-		kb_options = "grp:alt_shift_toggle,caps:escape_shifted_capslock",
+        kb_options = "grp:alt_shift_toggle,caps:escape_shifted_capslock",
 
-		follow_mouse = 1,
+        follow_mouse = 1,
 
-		sensitivity = 0,
+        sensitivity = 0,
 
-		touchpad = {
-			natural_scroll = false,
-		},
-	},
+        touchpad = {
+            natural_scroll = false,
+        },
+    },
 })
 
 ----------------
@@ -175,11 +175,11 @@ hl.config({
 ----------------
 
 hl.curve("myBezier", {
-	type = "bezier",
-	points = {
-		{ 0, 1 },
-		{ 0.18, 1.0 },
-	},
+    type = "bezier",
+    points = {
+        { 0,    1 },
+        { 0.18, 1.0 },
+    },
 })
 
 --------------------
@@ -187,39 +187,39 @@ hl.curve("myBezier", {
 --------------------
 
 hl.animation({
-	leaf = "windows",
-	enabled = true,
-	speed = 2,
-	bezier = "myBezier",
+    leaf = "windows",
+    enabled = true,
+    speed = 2,
+    bezier = "myBezier",
 })
 
 hl.animation({
-	leaf = "windowsOut",
-	enabled = true,
-	speed = 2,
-	bezier = "myBezier",
-	style = "popin 95%",
+    leaf = "windowsOut",
+    enabled = true,
+    speed = 2,
+    bezier = "myBezier",
+    style = "popin 95%",
 })
 
 hl.animation({
-	leaf = "border",
-	enabled = true,
-	speed = 12,
-	bezier = "myBezier",
+    leaf = "border",
+    enabled = true,
+    speed = 12,
+    bezier = "myBezier",
 })
 
 hl.animation({
-	leaf = "fade",
-	enabled = false,
-	speed = 2,
-	bezier = "default",
+    leaf = "fade",
+    enabled = false,
+    speed = 2,
+    bezier = "default",
 })
 
 hl.animation({
-	leaf = "workspaces",
-	enabled = true,
-	speed = 2,
-	bezier = "default",
+    leaf = "workspaces",
+    enabled = true,
+    speed = 2,
+    bezier = "default",
 })
 
 ---------------------
@@ -314,15 +314,15 @@ hl.bind(mainMod .. " + ALT + L", hl.dsp.window.resize({ x = -100, y = 0, relativ
 --------------------------
 
 for i = 1, 10 do
-	local key = i % 10
-	hl.bind(mainMod .. " + " .. key, hl.dsp.focus({ workspace = i }))
-	hl.bind(mainMod .. " + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
+    local key = i % 10
+    hl.bind(mainMod .. " + " .. key, hl.dsp.focus({ workspace = i }))
+    hl.bind(mainMod .. " + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
 end
 
 for i = 1, 10 do
-	local key = i % 10
-	hl.bind(mainMod .. " + CTRL + " .. key, hl.dsp.focus({ workspace = i + 10 }))
-	hl.bind(mainMod .. " + CTRL + SHIFT + " .. key, hl.dsp.window.move({ workspace = i + 10 }))
+    local key = i % 10
+    hl.bind(mainMod .. " + CTRL + " .. key, hl.dsp.focus({ workspace = i + 10 }))
+    hl.bind(mainMod .. " + CTRL + SHIFT + " .. key, hl.dsp.window.move({ workspace = i + 10 }))
 end
 
 ------------------------
@@ -332,10 +332,10 @@ end
 hl.bind(mainMod .. " + W", hl.dsp.workspace.toggle_special("magic"))
 
 hl.bind(
-	mainMod .. " + SHIFT + W",
-	hl.dsp.window.move({
-		workspace = "special:magic",
-	})
+    mainMod .. " + SHIFT + W",
+    hl.dsp.window.move({
+        workspace = "special:magic",
+    })
 )
 
 -------------------------
@@ -351,15 +351,15 @@ hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 --------------------------
 
 hl.bind(
-	"XF86AudioRaiseVolume",
-	hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+"),
-	{ locked = true, repeating = true }
+    "XF86AudioRaiseVolume",
+    hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+"),
+    { locked = true, repeating = true }
 )
 
 hl.bind(
-	"XF86AudioLowerVolume",
-	hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"),
-	{ locked = true, repeating = true }
+    "XF86AudioLowerVolume",
+    hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"),
+    { locked = true, repeating = true }
 )
 
 hl.bind("XF86AudioMute", hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"), { locked = true })
@@ -370,23 +370,23 @@ hl.bind("XF86AudioMute", hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SINK@ to
 
 hl.layer_rule({
 
-	match = {
-		namespace = "fuzzel",
-	},
+    match = {
+        namespace = "fuzzel",
+    },
 
-	blur = true,
-	ignore_alpha = 0.5,
-	no_anim = true,
+    blur = true,
+    ignore_alpha = 0.5,
+    no_anim = true,
 })
 
 hl.layer_rule({
 
-	match = {
-		namespace = "waybar",
-	},
+    match = {
+        namespace = "waybar",
+    },
 
-	blur = true,
-	ignore_alpha = 1,
+    blur = true,
+    ignore_alpha = 1,
 })
 
 ----------------------------
@@ -411,25 +411,25 @@ hl.layer_rule({
 --	opacity = 1,
 --})
 hl.window_rule({
-	match = {
-		class = "espanso",
-	},
-	float = true,
+    match = {
+        class = "espanso",
+    },
+    float = true,
 })
 ----------------------------
 ----- WORKSPACE RULES ------
 ----------------------------
 
 for i = 1, 10 do
-	hl.workspace_rule({
-		workspace = i,
-		monitor = "DP-3",
-	})
+    hl.workspace_rule({
+        workspace = i,
+        monitor = "DP-3",
+    })
 end
 
 for i = 11, 20 do
-	hl.workspace_rule({
-		workspace = i,
-		monitor = "HDMI-A-1",
-	})
+    hl.workspace_rule({
+        workspace = i,
+        monitor = "HDMI-A-1",
+    })
 end
