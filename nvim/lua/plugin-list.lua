@@ -7,7 +7,7 @@ return {
     "hrsh7th/cmp-buffer",
     "nvim-telescope/telescope.nvim",
     { "ThePrimeagen/harpoon", branch = "harpoon2" },
-    "folke/tokyonight.nvim",
+    "eldritch-theme/eldritch.nvim",
     "nvim-lualine/lualine.nvim",
     "brenoprata10/nvim-highlight-colors",
     "tpope/vim-fugitive",
