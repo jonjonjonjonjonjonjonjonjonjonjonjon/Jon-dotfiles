@@ -16,6 +16,7 @@ set -gx mask_char '*'
 set PATH ~/.local/bin/:$PATH
 export NNN_PLUG='v:imgview;p:preview-tui'
 set --export NNN_FIFO "/tmp/nnn.fifo"
+export QT_QPA_PLATFORMTHEME=qt6ct
 
 alias v nvim
 alias t tmux

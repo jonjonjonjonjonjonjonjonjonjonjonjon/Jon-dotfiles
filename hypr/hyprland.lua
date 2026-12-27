@@ -57,6 +57,8 @@ hl.on("hyprland.start", function()
 
     hl.exec_cmd("hyprpm reload -n")
 
+    hl.exec_cmd("hyprctl setcursor eldritch-great-old-green-cursors 25")
+
     hl.exec_cmd([[hyprctl dispatch "hl.dsp.focus({ workspace = 1 })"]])
     hl.exec_cmd([[hyprctl dispatch "hl.dsp.workspace.toggle_special('magic')"]])
     hl.exec_cmd([[hyprctl dispatch "hl.dsp.exec_cmd('kitty -1 -e sudo timeshift --check')"]]) --nedded to spawn in special workspace its stupid but it works
